@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>排班鹰 · 门店排班与考勤</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main">跳到正文</a>
+<header class="hdr">
+  <span class="brand" id="brand">排班鹰</span>
+  <nav aria-label="main">
+    <a id="navPricing" href="#pricing">定价</a>
+    <a id="navFaq" href="#faq">常见问题</a>
+    <a id="navTrial" href="#trial">申请试用</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="hero">
+    <h1 id="h1">排班鹰：门店排班与考勤</h1>
+    <p id="lead">面向团队的一站式门店排班与考勤工具：三档套餐月付或年付，现在就能免费试用。</p>
+    <button id="ctaHero" type="button">免费试用</button>
+  </section>
+  <section id="pricing">
+    <h2 id="pricingTitle">定价</h2>
+    <div id="billToggle" role="radiogroup" aria-label="billing">
+      <label><input type="radio" name="billing" value="monthly" checked>月付</label>
+      <label><input type="radio" name="billing" value="annual">年付（省 15%）</label>
+    </div>
+    <div id="planGrid" class="plan-grid"></div>
+  </section>
+  <section id="faq">
+    <h2>常见问题</h2>
+    <div id="faqList"></div>
+  </section>
+  <section id="reviews">
+    <h2>客户评价</h2>
+    <div id="reviewList"></div>
+  </section>
+  <section id="trial">
+    <h2>申请试用</h2>
+    <form id="trialForm" novalidate>
+      <div class="fld"><label for="tName">姓名</label><input id="tName" name="name"></div>
+      <div class="fld"><label for="tEmail">邮箱</label><input id="tEmail" name="email" type="email"></div>
+      <div class="fld"><label for="tCompany">公司</label><input id="tCompany" name="company"></div>
+      <p id="formErr" role="alert" aria-live="assertive"></p>
+      <button id="tSubmit" type="submit">提交申请</button>
+    </form>
+    <p id="receipt" hidden></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

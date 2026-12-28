@@ -1,0 +1,67 @@
+{
+ "code": "00042",
+ "diff": "medium",
+ "brand": "排班鹰",
+ "brand_en": "ShiftEagle",
+ "desc": "门店排班与考勤",
+ "desc_en": "store shift scheduling and attendance",
+ "topic": "「排班鹰」门店排班与考勤 SaaS 的落地页——三档套餐月付/年付切换、FAQ 折叠、试用申请表单",
+ "keywords": [
+  "排班鹰",
+  "门店排班",
+  "考勤打卡"
+ ],
+ "plans": [
+  [
+   "starter",
+   "入门版",
+   "Starter",
+   0
+  ],
+  [
+   "team",
+   "团队版",
+   "Team",
+   2900
+  ],
+  [
+   "business",
+   "企业版",
+   "Business",
+   6900
+  ]
+ ],
+ "discount_bp": 8500,
+ "quota_labels": [
+  "门店",
+  "员工",
+  "排班表/月",
+  "打卡记录保留(天)"
+ ],
+ "quota_vals": [
+  [
+   "1",
+   "10",
+   "4",
+   "90"
+  ],
+  [
+   "10",
+   "200",
+   "60",
+   "365"
+  ],
+  [
+   "不限",
+   "2000",
+   "不限",
+   "1095"
+  ]
+ ],
+ "pid": "8321",
+ "scene": "saas",
+ "sums_skip_prefix": [
+  "docs/"
+ ],
+ "sums_skip_note": "docs/ 是每次运行都会重写的日志与由日志生成的验收说明，进 zip 供人看但不进 SHA256SUMS（否则买家跑一遍测试校验和必 mismatch）"
+}

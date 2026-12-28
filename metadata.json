@@ -1,0 +1,33 @@
+{
+ "code": "00042",
+ "scene": "SaaS 落地页",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "中等",
+ "pid": "8321",
+ "title": "B1 Visual Coding 网站开发·SaaS 落地页·中等·#00042",
+ "topic": "「排班鹰」门店排班与考勤 SaaS 的落地页——三档套餐月付/年付切换、FAQ 折叠、试用申请表单",
+ "brand": "排班鹰",
+ "brand_en": "ShiftEagle",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08"
+ ],
+ "keywords": [
+  "排班鹰",
+  "门店排班",
+  "考勤打卡"
+ ],
+ "data_shape": "plans=3 faqs=6 reviews=8 quota_labels=4"
+}
